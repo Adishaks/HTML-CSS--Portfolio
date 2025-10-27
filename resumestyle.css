@@ -1,0 +1,326 @@
+* {
+    font-family: "Libertinus Mono", monospace;
+    margin: 0;
+    padding: 0;
+    /*background-color: black;*/
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+}
+
+#home {
+    /*width: 100%; */
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    margin-left: 50%;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+
+}
+
+.link {
+    margin-left: 80px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 900;
+    color: rgb(27, 25, 25);
+}
+
+.link:hover {
+    color: red;
+}
+
+/*home*/
+
+
+.hero {
+    margin-top: 10%;
+    margin-left: 20%;
+}
+
+.hero h1 {
+    font-size: 80px;
+}
+
+#ks {
+    color: rgb(238, 30, 30);
+}
+
+.hero p {
+    font-size: 40px;
+    font-weight: 700;
+    margin: 20px 0px 40px 0px;
+    
+}
+
+.hero a {
+    background-color: black;
+    color: rgb(243, 32, 32);
+    padding: 10px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.hero-image {
+    width: 50%;
+  margin-top: 0.5px;
+   margin-left: 70%;
+    
+}
+
+/*about section*/
+
+#about {
+    margin: 20% 8% 0 8%;
+    /*left right top bottom*/
+}
+
+.heading {
+    text-align: center;
+}
+
+.heading h1 {
+    font-size: 40px;
+}
+
+.heading span {
+    font-size: 30px;
+    font-weight: 800;
+    color: rgb(247, 24, 24);
+}
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.about-image img {
+    width: 80%;
+    border-radius: 50%;
+}
+
+.about-details {
+    line-height: 1.6;
+    margin-top: 60px;
+}
+
+.about-details p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.information {
+    margin: 30px 10px;
+}
+
+.info-box {
+    margin-bottom: 20px;
+}
+
+.info-box span {
+    margin-left: 30px;
+    font-weight: 700;
+}
+
+/*SKILLS SECTION*/
+
+#skills {
+    margin: 20% 8% 0 8%;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 70px;
+    margin-top: 5%;
+}
+
+.bar-container {
+    margin-top: 50px;
+}
+
+.skill-image {
+    border-radius: 90%;
+}
+
+.progress-bar {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 20px 0px;
+    align-items: center;
+}
+
+.bar {
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 0px;
+}
+
+.htmlbar {
+    background-color: rgb(223, 42, 42);
+    width: 85%;
+}
+
+.cssbar {
+    background-color: rgb(223, 42, 42);
+    width: 90%;
+}
+
+.jsbar {
+    background-color: rgb(223, 42, 42);
+    width: 91%;
+}
+
+.reactbar {
+    background-color: rgb(223, 42, 42);
+    width: 60%;
+}
+
+.angularbar {
+    background-color: rgb(223, 42, 42);
+    width: 75%;
+}
+
+/*project section*/
+
+#project{
+     margin: 20% 8% 0 8%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+ }
+
+ .projdiv{
+    text-align: center;
+ }
+
+
+ .parent{
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-around;
+ }
+
+ .card{
+    width: 500px;
+    background-color: white;
+    padding: 10px;
+ }
+
+ #para{
+    padding-top: 10px;
+    text-align: left;
+
+ }
+
+ /*project button*/
+
+ projbtn{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 10px;
+     width: 150px;
+    height: 50px;
+    background-color: white;
+    font-size: 30px;
+    font-weight: 800;
+    border-radius: 20px;
+    text-decoration: none;
+ }
+
+ 
+ #projbtn{
+    width: 150px;
+    height: 50px;
+    background-color: white;
+    font-size: 20px;
+    font-weight: 800;
+    border-radius: 20px;
+    text-decoration: none;
+    justify-content: space-evenly;
+    margin-left: 30%;
+ }
+
+ /*COntacts icons*/
+
+#contact {
+    margin: 20% 8% 0% 8%;
+    padding-bottom: 20px;
+}
+
+.contact-icons{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+}
+
+.icon,.up-arrow {
+    width: 50px;
+    height: 50px;
+    margin: 0px 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon i {
+    color: black;
+}
+
+.icon:hover {
+    background-image: linear-gradient(to top right, rgb(16, 15, 15), red);
+    animation: shake 2s;
+}
+
+@keyframes shake{
+    10%{
+        transform: rotate(15deg);
+    }
+    20%{
+        transform: rotate(-15deg);
+    }
+    30%{
+        transform: rotate(15deg);
+    }
+    40%{
+        transform: rotate(-15deg);
+    }
+}
+
+/*footer*/
+
+footer{
+    margin: 8%;
+}
+
+footer p{
+   justify-content: center;
+    display: flex;
+    font-size: 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+
+  
+}
+
+.up-arrow{
+     background-image: linear-gradient(to top right, rgb(251, 193, 86), rgb(247, 99, 13));
+    animation: shake 2s;
+    float: right;
+    margin-bottom: 30px;
+}
+
